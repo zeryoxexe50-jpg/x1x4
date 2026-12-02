@@ -28,6 +28,7 @@ public class X1X4 {
         MinecraftForge.EVENT_BUS.register(new HudRenderer());
         MinecraftForge.EVENT_BUS.register(new HitEffects());
         FMLCommonHandler.instance().bus().register(this);
+        FMLCommonHandler.instance().bus().register(new Effects());
     }
 
     @SubscribeEvent
